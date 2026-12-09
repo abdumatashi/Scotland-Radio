@@ -1,0 +1,532 @@
+[
+ {
+  "id": "p1789080599",
+  "n": "Scotcast",
+  "s": "BBC Radio Scotland",
+  "c": "News & Politics",
+  "a": "#0065bd",
+  "b": "#00305e",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/14/d3/dc/14d3dc8c-c106-233e-4655-463ceb1da232/mza_11635426548618505629.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/m00272kp.rss"
+ },
+ {
+  "id": "p1666587128",
+  "n": "Debate Night",
+  "s": "BBC Scotland",
+  "c": "News & Politics",
+  "a": "#1f9d7a",
+  "b": "#0b5a47",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/fc/10/81/fc1081d8-82f8-6bb1-979c-360d4807e7f3/mza_8845476232787047624.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p0dxdqcc.rss"
+ },
+ {
+  "id": "p1436285562",
+  "n": "Podlitical",
+  "s": "BBC Radio Scotland",
+  "c": "News & Politics",
+  "a": "#8e44c9",
+  "b": "#3b1d78",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/0d/49/ac/0d49ac61-8160-0edd-e80d-8002846fafa2/mza_7203749225587086735.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p06l4482.rss"
+ },
+ {
+  "id": "p1675487585",
+  "n": "Planet Holyrood - The Scottish Politics Show",
+  "s": "Reach Podcasts",
+  "c": "News & Politics",
+  "a": "#c8102e",
+  "b": "#6a0e19",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/e6/90/00e69075-b1f0-bf3f-fc9e-c81c7d703f48/mza_9614574377027630556.png/600x600bb.jpg",
+  "feed": "https://feeds.megaphone.fm/RPSL2869686557"
+ },
+ {
+  "id": "p1722164165",
+  "n": "The Bylines Scotland Podcast",
+  "s": "Bylines Scotland podcast",
+  "c": "News & Politics",
+  "a": "#e0792d",
+  "b": "#8f3a13",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/06/a5/8d/06a58db9-00b2-5198-7c2e-69da82073d0c/mza_14894743662820885110.jpg/600x600bb.jpg",
+  "feed": "https://anchor.fm/s/ef16d0ec/podcast/rss"
+ },
+ {
+  "id": "p1313280418",
+  "n": "Podcasts By The Scottish Parliament",
+  "s": "The Scottish Parliament",
+  "c": "News & Politics",
+  "a": "#d93b8a",
+  "b": "#7b1450",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts125/v4/8c/82/3b/8c823b1e-f355-c87a-dd99-249746ce8ae2/mza_3850775164536308291.png/600x600bb.jpg",
+  "feed": "https://feed.podbean.com/scottishparliament/feed.xml"
+ },
+ {
+  "id": "p1366985772",
+  "n": "Angry Scotland Podcast",
+  "s": "Angry Scotland",
+  "c": "News & Politics",
+  "a": "#3aa655",
+  "b": "#145c2c",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/ab/1c/52/ab1c5203-486f-1513-c633-616683db8d17/mza_7271122376773098778.png/600x600bb.jpg",
+  "feed": "https://angryscotland.wpcomstaging.com/feed/podcast/"
+ },
+ {
+  "id": "p129625085",
+  "n": "Scottish Football Podcast",
+  "s": "BBC Radio Scotland",
+  "c": "Sport",
+  "a": "#e8a920",
+  "b": "#b5560f",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/5d/11/eb/5d11eb7b-e1e8-fee9-d56e-1449ce6edc5e/mza_11388402499936898455.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p02nrsc7.rss"
+ },
+ {
+  "id": "p1480821806",
+  "n": "BBC Radio Scotland Rugby Podcast",
+  "s": "BBC Radio Scotland",
+  "c": "Sport",
+  "a": "#0065bd",
+  "b": "#00305e",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/bb/c6/d3/bbc6d37f-b8e1-3460-bacd-15560075b859/mza_6816335529948474301.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p07nvrfp.rss"
+ },
+ {
+  "id": "p326861001",
+  "n": "Off the Ball Podcast",
+  "s": "BBC Radio Scotland",
+  "c": "Sport",
+  "a": "#1f9d7a",
+  "b": "#0b5a47",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/a5/a9/83/a5a983ef-428e-2595-0ad9-c704aec8ed2c/mza_15835896792904798472.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p02nrtp3.rss"
+ },
+ {
+  "id": "p1589474091",
+  "n": "Sacked in the Morning",
+  "s": "BBC Radio Scotland",
+  "c": "Sport",
+  "a": "#8e44c9",
+  "b": "#3b1d78",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/50/7d/48/507d48c9-5b1c-b496-7b61-4ccc95685f9c/mza_12064404681447979986.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p09y3hss.rss"
+ },
+ {
+  "id": "p304936264",
+  "n": "The Terrace Scottish Football Podcast",
+  "s": "Terrace Podcast",
+  "c": "Sport",
+  "a": "#c8102e",
+  "b": "#6a0e19",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/f0/17/11/f017117f-2f6e-e231-7ca5-0646ff156687/mza_2716539300586879620.jpeg/600x600bb.jpg",
+  "feed": "https://feeds.megaphone.fm/COMG2728667470"
+ },
+ {
+  "id": "p1637083038",
+  "n": "The Big Scottish Football Podcast",
+  "s": "Bauer Media",
+  "c": "Sport",
+  "a": "#e0792d",
+  "b": "#8f3a13",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/11/71/28/11712862-7064-d300-c636-cc1b5263fad5/mza_7988919568010298170.jpeg/600x600bb.jpg",
+  "feed": "https://rss.podplaystudio.com/1344.xml"
+ },
+ {
+  "id": "p1879759417",
+  "n": "Scottish Football Social Club",
+  "s": "Premier Sports",
+  "c": "Sport",
+  "a": "#d93b8a",
+  "b": "#7b1450",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/cd/29/2b/cd292bf5-26f1-fbd0-17eb-a6e23b24c01b/mza_12981762559909262472.jpeg/600x600bb.jpg",
+  "feed": "https://feeds.acast.com/public/shows/68920d3d3a582a36b3b0f9e7"
+ },
+ {
+  "id": "p1252428534",
+  "n": "A Celtic State of Mind",
+  "s": "A State of Mind",
+  "c": "Sport",
+  "a": "#3aa655",
+  "b": "#145c2c",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e8/6b/52/e86b5280-e024-73c9-a8b3-05e8886fda1a/mza_11599170231652484349.jpg/600x600bb.jpg",
+  "feed": "https://feeds.megaphone.fm/COMG6839484448"
+ },
+ {
+  "id": "p1195370479",
+  "n": "The Scottish Rugby Podcast",
+  "s": "The Scottish Rugby Blog",
+  "c": "Sport",
+  "a": "#e8a920",
+  "b": "#b5560f",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f6/41/62/f64162bd-c9a9-0f06-4ed2-739c4628bfc6/mza_3014057125012352765.jpeg/600x600bb.jpg",
+  "feed": "https://feeds.megaphone.fm/COMG2767222110"
+ },
+ {
+  "id": "p1881954400",
+  "n": "Scotland Rugby News Podcast",
+  "s": "Scotland Rugby News",
+  "c": "Sport",
+  "a": "#0065bd",
+  "b": "#00305e",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/20/14/ca/2014caf1-84e2-2424-4f09-34b68699a02d/mza_4648365167017809431.jpg/600x600bb.jpg",
+  "feed": "https://feeds.megaphone.fm/COMG7292831488"
+ },
+ {
+  "id": "p1596766387",
+  "n": "Behind The Goals with Rachel and Leanne",
+  "s": "BBC Radio Scotland",
+  "c": "Sport",
+  "a": "#1f9d7a",
+  "b": "#0b5a47",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ad/33/42/ad334230-204c-7726-2c29-decb58ee5814/mza_1963592886183953319.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p0b5m880.rss"
+ },
+ {
+  "id": "p1495721213",
+  "n": "The Scottish History Podcast",
+  "s": "Owen Innes",
+  "c": "History & Culture",
+  "a": "#8e44c9",
+  "b": "#3b1d78",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/15/f2/f8/15f2f82d-e485-8ffc-91cb-81edc6b878ca/mza_2367063202797976028.jpeg/600x600bb.jpg",
+  "feed": "https://feeds.acast.com/public/shows/5f1ceb12292a624550dcbe71"
+ },
+ {
+  "id": "p1443659705",
+  "n": "Scottish History Out of Order",
+  "s": "Michael Wilson-Park",
+  "c": "History & Culture",
+  "a": "#c8102e",
+  "b": "#6a0e19",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/df/8a/34/df8a34bf-0537-93b8-f357-01c249445a8d/mza_11505351847209274682.jpg/600x600bb.jpg",
+  "feed": "https://media.rss.com/scottish-history-out-of-order/feed.xml"
+ },
+ {
+  "id": "p1852985953",
+  "n": "Hidden Histories Of The Scottish Borders",
+  "s": "Thistle And Time",
+  "c": "History & Culture",
+  "a": "#e0792d",
+  "b": "#8f3a13",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/62/c2/9c/62c29c64-231f-4e95-611a-f888b14a4a73/mza_1428987120409937382.jpg/600x600bb.jpg",
+  "feed": "https://anchor.fm/s/10b9f1904/podcast/rss"
+ },
+ {
+  "id": "p1472417124",
+  "n": "Stories of Scotland",
+  "s": "Carrying Stream",
+  "c": "History & Culture",
+  "a": "#d93b8a",
+  "b": "#7b1450",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/57/84/f0/5784f0e9-e297-f051-d6e7-5a641772ebc6/mza_11107410017145227277.jpg/600x600bb.jpg",
+  "feed": "https://feeds.acast.com/public/shows/6553aa22af09e00012853963"
+ },
+ {
+  "id": "p1872635194",
+  "n": "Historic Scotland Podcast",
+  "s": "Historic Scotland",
+  "c": "History & Culture",
+  "a": "#3aa655",
+  "b": "#145c2c",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/98/32/4e/98324edf-dee8-a7ad-466c-30148f6dbf5d/mza_2296446638586469003.jpg/600x600bb.jpg",
+  "feed": "https://feed.pod.co/historic-scotland"
+ },
+ {
+  "id": "p1502116449",
+  "n": "Witches of Scotland",
+  "s": "claire mitchell and zoe venditozzi",
+  "c": "History & Culture",
+  "a": "#e8a920",
+  "b": "#b5560f",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts113/v4/e5/d7/03/e5d7031f-ab38-c6d9-b30e-a6bade2352de/mza_2964471408279978306.jpg/600x600bb.jpg",
+  "feed": "https://api.riverside.fm/hosting/4BzBqoRh.rss"
+ },
+ {
+  "id": "p1501095592",
+  "n": "Tales From Wyrd Scotland",
+  "s": "You Better Run Records",
+  "c": "History & Culture",
+  "a": "#0065bd",
+  "b": "#00305e",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/2a/68/eb/2a68ebd9-05d1-46a9-a881-64c31305b11c/mza_13278881548077232524.png/600x600bb.jpg",
+  "feed": "https://feeds.feedburner.com/TalesFromWyrdScotland"
+ },
+ {
+  "id": "p1778864127",
+  "n": "The Scottish Folklore Podcast",
+  "s": "The Scottish Folklore Podcast",
+  "c": "History & Culture",
+  "a": "#1f9d7a",
+  "b": "#0b5a47",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/15/b5/b5/15b5b50f-88a0-9668-9a2b-f80fbbfe3444/mza_18285854878253222175.jpeg/600x600bb.jpg",
+  "feed": "https://feeds.acast.com/public/shows/6734e66ca7d4829cee183d16"
+ },
+ {
+  "id": "p1674005044",
+  "n": "Scottish Folk",
+  "s": "eileen budd",
+  "c": "History & Culture",
+  "a": "#8e44c9",
+  "b": "#3b1d78",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/a2/57/40/a257407d-2915-ce87-a2dc-4120f0e14921/mza_9766915600540828773.jpg/600x600bb.jpg",
+  "feed": "https://anchor.fm/s/db4b07cc/podcast/rss"
+ },
+ {
+  "id": "p1784132817",
+  "n": "The Scottish Food History Podcast",
+  "s": "Tenement Kitchen",
+  "c": "History & Culture",
+  "a": "#c8102e",
+  "b": "#6a0e19",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3d/83/de/3d83de72-0242-b066-0749-4db31306cdb6/mza_17728999501060577878.png/600x600bb.jpg",
+  "feed": "https://media.rss.com/the-scottish-food-history-podcast/feed.xml"
+ },
+ {
+  "id": "p1726365194",
+  "n": "House of the Lion: A Blood Soaked Throne",
+  "s": "BBC Radio Scotland",
+  "c": "History & Culture",
+  "a": "#e0792d",
+  "b": "#8f3a13",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/fe/e7/1e/fee71ed8-4bd6-0029-c3a6-b1fc0d89501e/mza_7085970514684365920.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p0h5q3rb.rss"
+ },
+ {
+  "id": "p1741993276",
+  "n": "Disclosure Investigates",
+  "s": "BBC Radio Scotland",
+  "c": "True Crime",
+  "a": "#d93b8a",
+  "b": "#7b1450",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/d1/b5/f7/d1b5f711-5219-3991-1ce0-c0154721637b/mza_15572335547489206104.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p0hrmv27.rss"
+ },
+ {
+  "id": "p1768253985",
+  "n": "Inside Murder Trial",
+  "s": "BBC Radio Scotland",
+  "c": "True Crime",
+  "a": "#3aa655",
+  "b": "#145c2c",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/00/cc/28/00cc287e-214e-9d9c-1c2a-8c671ccd03cf/mza_2218159501724707461.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/m00238q2.rss"
+ },
+ {
+  "id": "p1576071512",
+  "n": "Scottish Murders",
+  "s": "Cluarantonn",
+  "c": "True Crime",
+  "a": "#e8a920",
+  "b": "#b5560f",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/65/e3/79/65e3793c-736d-c7fb-2a76-1170d66b8fbd/mza_10146798712679726007.jpg/600x600bb.jpg",
+  "feed": "https://www.spreaker.com/show/5530461/episodes/feed"
+ },
+ {
+  "id": "p1627321424",
+  "n": "Murder Scotland",
+  "s": "Allan Nicol, Julie Lamont",
+  "c": "True Crime",
+  "a": "#0065bd",
+  "b": "#00305e",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b3/ea/b2/b3eab225-daca-4840-8c30-aae927c20c30/mza_3784121301761900107.jpg/600x600bb.jpg",
+  "feed": "https://rss.buzzsprout.com/1997891.rss"
+ },
+ {
+  "id": "p1646237461",
+  "n": "The Cruelty",
+  "s": "BBC Radio Scotland",
+  "c": "True Crime",
+  "a": "#1f9d7a",
+  "b": "#0b5a47",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/cb/68/08/cb6808d7-5a31-7287-2148-e4a5e2e1f847/mza_13897521087419502672.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p0czw33q.rss"
+ },
+ {
+  "id": "p1560337631",
+  "n": "Who Killed Emma?",
+  "s": "BBC Radio Scotland",
+  "c": "True Crime",
+  "a": "#8e44c9",
+  "b": "#3b1d78",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/65/38/5d/65385d47-829a-beca-7c41-22b7adcec0b9/mza_6189280391660214953.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p09bxhkf.rss"
+ },
+ {
+  "id": "p1703214959",
+  "n": "The Missing Madonna",
+  "s": "BBC Radio Scotland",
+  "c": "True Crime",
+  "a": "#c8102e",
+  "b": "#6a0e19",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/f7/b1/b9/f7b1b9e4-09fd-8606-ed49-a9b1b0b207d0/mza_6470378521568323247.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p0g7fyrn.rss"
+ },
+ {
+  "id": "p261779480",
+  "n": "Scotland Outdoors",
+  "s": "BBC Radio Scotland",
+  "c": "Travel & Nature",
+  "a": "#e0792d",
+  "b": "#8f3a13",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/8d/3e/c6/8d3ec640-4904-2727-8882-df4842cfcac1/mza_5806027577886718375.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p02nrtq1.rss"
+ },
+ {
+  "id": "p1554657285",
+  "n": "Wild for Scotland Podcast",
+  "s": "Tremula Network",
+  "c": "Travel & Nature",
+  "a": "#d93b8a",
+  "b": "#7b1450",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/37/80/30/378030a7-73a6-3b61-493f-5c9947442e0f/mza_10834913998584380535.jpg/600x600bb.jpg",
+  "feed": "https://rss.buzzsprout.com/2025141.rss"
+ },
+ {
+  "id": "p1713742742",
+  "n": "Scottish Island Adventures",
+  "s": "The Big Light / Caledonian MacBrayne",
+  "c": "Travel & Nature",
+  "a": "#3aa655",
+  "b": "#145c2c",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/4b/75/79/4b7579f4-aaff-d8ab-8501-b124e4314909/mza_17735110364816473911.jpg/600x600bb.jpg",
+  "feed": "https://feeds.megaphone.fm/TBL3779863461"
+ },
+ {
+  "id": "p492432054",
+  "n": "Simply Scottish",
+  "s": "Andrew McDiarmid",
+  "c": "Travel & Nature",
+  "a": "#e8a920",
+  "b": "#b5560f",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/5e/38/f3/5e38f3b6-7aba-5db6-0b05-5a5924e64e7b/mza_8804347697952387133.jpg/600x600bb.jpg",
+  "feed": "https://simplyscottish.podomatic.com/rss2.xml"
+ },
+ {
+  "id": "p1530635686",
+  "n": "Scottish Blethers",
+  "s": "Liz Lister & Helen Houston",
+  "c": "Travel & Nature",
+  "a": "#0065bd",
+  "b": "#00305e",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/4e/a6/93/4ea693bd-b2b2-d2f4-6dfc-a980ed36f018/mza_1747773425989517744.jpg/600x600bb.jpg",
+  "feed": "https://anchor.fm/s/2be5f850/podcast/rss"
+ },
+ {
+  "id": "p1523094743",
+  "n": "Life in Scotland",
+  "s": "Yvette and Craig Webster: Scotland Travel Bloggers",
+  "c": "Travel & Nature",
+  "a": "#1f9d7a",
+  "b": "#0b5a47",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/24/04/fd/2404fd9b-e11b-74fe-d53e-56099c9a1b73/mza_11674569214810007755.jpg/600x600bb.jpg",
+  "feed": "https://rss.libsyn.com/shows/284300/destinations/2184749.xml"
+ },
+ {
+  "id": "p1680925816",
+  "n": "Scotland Grows Show",
+  "s": "Scotland Grows",
+  "c": "Travel & Nature",
+  "a": "#8e44c9",
+  "b": "#3b1d78",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4b/f7/44/4bf744c1-2ab7-0a48-9220-c37afe359847/mza_12647259721316102424.jpg/600x600bb.jpg",
+  "feed": "https://feed.podbean.com/mailiuh/feed.xml"
+ },
+ {
+  "id": "p1400851465",
+  "n": "Classic Scottish Albums",
+  "s": "BBC Radio Scotland",
+  "c": "Music, Arts & Books",
+  "a": "#c8102e",
+  "b": "#6a0e19",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts115/v4/86/92/69/869269f1-3b76-48c2-b19f-5e5f8cd0dedf/mza_5247504058705694827.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/b007rw2x.rss"
+ },
+ {
+  "id": "p1639890217",
+  "n": "Scottish Poetry Library Podcast",
+  "s": "Scottish Poetry Library",
+  "c": "Music, Arts & Books",
+  "a": "#e0792d",
+  "b": "#8f3a13",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts122/v4/5d/48/28/5d4828a7-c1e9-5af1-a934-302fbd9d1a1b/mza_16324668484791342823.jpg/600x600bb.jpg",
+  "feed": "https://feed.podbean.com/splpodcast/feed.xml"
+ },
+ {
+  "id": "p1809785781",
+  "n": "Made in Scotland",
+  "s": "Scotland Audio Network",
+  "c": "Music, Arts & Books",
+  "a": "#d93b8a",
+  "b": "#7b1450",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4c/49/f5/4c49f5ce-efd3-6361-c745-957ad5fe323d/mza_11637643098439729154.jpg/600x600bb.jpg",
+  "feed": "https://feeds.captivate.fm/madeinscotland/"
+ },
+ {
+  "id": "p1804924295",
+  "n": "Bloody Scotland: The Podcast",
+  "s": "Bloody Scotland",
+  "c": "Music, Arts & Books",
+  "a": "#3aa655",
+  "b": "#145c2c",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/30/0a/e9/300ae9b3-953a-441a-2ca7-53f6d14a74a0/mza_17966830513532741404.png/600x600bb.jpg",
+  "feed": "https://feed.podbean.com/bloodyscotland/feed.xml"
+ },
+ {
+  "id": "p1539299011",
+  "n": "Ear to the Ground Scotland",
+  "s": "Ear to the Ground Scotland",
+  "c": "Music, Arts & Books",
+  "a": "#e8a920",
+  "b": "#b5560f",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts112/v4/23/6b/45/236b453d-8ca6-e556-0fe4-f67674694313/mza_4360104600892450176.jpg/600x600bb.jpg",
+  "feed": "https://feed.podbean.com/eartothegroundscotland/feed.xml"
+ },
+ {
+  "id": "p1207771587",
+  "n": "Breaking the News",
+  "s": "BBC Radio Scotland",
+  "c": "Comedy & Lifestyle",
+  "a": "#0065bd",
+  "b": "#00305e",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/0d/23/9f/0d239fe2-78ce-c85b-a980-26d74ddf8749/mza_6148557719926457933.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/b066zypj.rss"
+ },
+ {
+  "id": "p1820961311",
+  "n": "Situationships with Sophie and Christine",
+  "s": "BBC Radio Scotland",
+  "c": "Comedy & Lifestyle",
+  "a": "#1f9d7a",
+  "b": "#0b5a47",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3a/82/9b/3a829b81-d78b-12dd-a734-a171b4090c9e/mza_12718180395623640998.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/p0ljk1vg.rss"
+ },
+ {
+  "id": "p1559896582",
+  "n": "Our Story",
+  "s": "BBC Radio Scotland",
+  "c": "Comedy & Lifestyle",
+  "a": "#8e44c9",
+  "b": "#3b1d78",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/7c/ce/7a/7cce7a98-0c9d-b752-ff62-45359e211d40/mza_7847967908843526940.jpg/600x600bb.jpg",
+  "feed": "https://podcasts.files.bbci.co.uk/m000sxrw.rss"
+ },
+ {
+  "id": "p1857782824",
+  "n": "Scotland the Drive",
+  "s": "Scotland the Drive",
+  "c": "Comedy & Lifestyle",
+  "a": "#c8102e",
+  "b": "#6a0e19",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/36/18/b0361864-cf54-3466-a53e-1052b5d27e88/mza_1350584109790621735.jpg/600x600bb.jpg",
+  "feed": "https://anchor.fm/s/108f4ad68/podcast/rss"
+ },
+ {
+  "id": "p1676401817",
+  "n": "Coffee Break Gaelic - learn Scottish Gaelic on your Coffee Break",
+  "s": "Coffee Break Languages",
+  "c": "Learn Gaelic",
+  "a": "#e0792d",
+  "b": "#8f3a13",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts126/v4/1e/69/90/1e6990f8-efed-5958-a1e7-9a3fa422b6c1/mza_12036730919170546904.jpeg/600x600bb.jpg",
+  "feed": "https://feeds.acast.com/public/shows/64071acbb4fca80011262368"
+ }
+]
